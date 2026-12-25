@@ -1,0 +1,1587 @@
+{
+  "assumptions": {
+    "prior": [
+      0.28,
+      0.07,
+      0.52,
+      0.13
+    ],
+    "returns_net": [
+      [
+        0.22,
+        -0.14
+      ],
+      [
+        -0.02,
+        -0.38
+      ],
+      [
+        -0.02,
+        0.18
+      ],
+      [
+        -0.26,
+        -0.06
+      ]
+    ],
+    "capital": 1000000.0,
+    "risky_basket_cap": 0.6,
+    "objective": "expected natural log of terminal wealth",
+    "cash_return": 0,
+    "prices_fixed_until_initial_reports_arrive": true,
+    "finite_model_not_empirical_results": true
+  },
+  "channels": {
+    "no_report": {
+      "fee": 0,
+      "capital": 1000000.0,
+      "kernel": [
+        [
+          1.0
+        ],
+        [
+          1.0
+        ],
+        [
+          1.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "gross_expected_log_growth": 0.012725026161897305,
+      "gross_wealth_ce": 1012806.3338219804,
+      "net_wealth_ce": 1012806.3338219804,
+      "reservation_price_vs_no_report": -0.0,
+      "outcomes": [
+        {
+          "message": 0,
+          "probability": 1.0,
+          "posterior": [
+            0.28,
+            0.07,
+            0.52,
+            0.13
+          ],
+          "shortfall_probability": 0.35000000000000003,
+          "contraction_probability": 0.2,
+          "weights_producers_airlines_cash": [
+            0.5161494503296822,
+            0.483850549670318,
+            -2.220446049250313e-16
+          ],
+          "expected_log_growth": 0.012725026161897305,
+          "optimality_gap_bound": 8.319449049743088e-12
+        }
+      ]
+    },
+    "supply_80": {
+      "fee": 8000,
+      "capital": 1000000.0,
+      "kernel": [
+        [
+          0.8,
+          0.19999999999999996
+        ],
+        [
+          0.8,
+          0.19999999999999996
+        ],
+        [
+          0.19999999999999996,
+          0.8
+        ],
+        [
+          0.19999999999999996,
+          0.8
+        ]
+      ],
+      "gross_expected_log_growth": 0.05174589104135964,
+      "gross_wealth_ce": 1053108.1043064508,
+      "net_wealth_ce": 1044683.2394719991,
+      "reservation_price_vs_no_report": 38269.357456908074,
+      "outcomes": [
+        {
+          "message": 0,
+          "probability": 0.41000000000000003,
+          "posterior": [
+            0.5463414634146342,
+            0.13658536585365855,
+            0.2536585365853658,
+            0.06341463414634145
+          ],
+          "shortfall_probability": 0.6829268292682927,
+          "contraction_probability": 0.2,
+          "weights_producers_airlines_cash": [
+            0.6,
+            0.0,
+            0.4
+          ],
+          "expected_log_growth": 0.05227213190102018,
+          "optimality_gap_bound": 0.0
+        },
+        {
+          "message": 1,
+          "probability": 0.59,
+          "posterior": [
+            0.09491525423728812,
+            0.02372881355932203,
+            0.705084745762712,
+            0.176271186440678
+          ],
+          "shortfall_probability": 0.11864406779661016,
+          "contraction_probability": 0.2,
+          "weights_producers_airlines_cash": [
+            0.0,
+            0.6,
+            0.4
+          ],
+          "expected_log_growth": 0.051380198240578594,
+          "optimality_gap_bound": 0.0
+        }
+      ]
+    },
+    "supply_90": {
+      "fee": 30000,
+      "capital": 1000000.0,
+      "kernel": [
+        [
+          0.9,
+          0.09999999999999998
+        ],
+        [
+          0.9,
+          0.09999999999999998
+        ],
+        [
+          0.09999999999999998,
+          0.9
+        ],
+        [
+          0.09999999999999998,
+          0.9
+        ]
+      ],
+      "gross_expected_log_growth": 0.06708999632718966,
+      "gross_wealth_ce": 1069391.7151707395,
+      "net_wealth_ce": 1037309.9637156173,
+      "reservation_price_vs_no_report": 52913.61485788646,
+      "outcomes": [
+        {
+          "message": 0,
+          "probability": 0.38000000000000006,
+          "posterior": [
+            0.6631578947368422,
+            0.16578947368421054,
+            0.13684210526315785,
+            0.03421052631578946
+          ],
+          "shortfall_probability": 0.8289473684210527,
+          "contraction_probability": 0.2,
+          "weights_producers_airlines_cash": [
+            0.6,
+            0.0,
+            0.4
+          ],
+          "expected_log_growth": 0.07276653648907495,
+          "optimality_gap_bound": 0.0
+        },
+        {
+          "message": 1,
+          "probability": 0.6200000000000001,
+          "posterior": [
+            0.045161290322580636,
+            0.011290322580645159,
+            0.7548387096774193,
+            0.18870967741935482
+          ],
+          "shortfall_probability": 0.0564516129032258,
+          "contraction_probability": 0.19999999999999998,
+          "weights_producers_airlines_cash": [
+            0.0,
+            0.6,
+            0.4
+          ],
+          "expected_log_growth": 0.06361082655055028,
+          "optimality_gap_bound": 0.0
+        }
+      ]
+    },
+    "demand_80": {
+      "fee": 5000,
+      "capital": 1000000.0,
+      "kernel": [
+        [
+          0.19999999999999996,
+          0.8
+        ],
+        [
+          0.8,
+          0.19999999999999996
+        ],
+        [
+          0.19999999999999996,
+          0.8
+        ],
+        [
+          0.8,
+          0.19999999999999996
+        ]
+      ],
+      "gross_expected_log_growth": 0.03314815059204474,
+      "gross_wealth_ce": 1033703.671708655,
+      "net_wealth_ce": 1028535.1533501117,
+      "reservation_price_vs_no_report": 20215.98496610968,
+      "outcomes": [
+        {
+          "message": 0,
+          "probability": 0.32,
+          "posterior": [
+            0.175,
+            0.17500000000000002,
+            0.32499999999999996,
+            0.325
+          ],
+          "shortfall_probability": 0.35,
+          "contraction_probability": 0.5,
+          "weights_producers_airlines_cash": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "expected_log_growth": 0.0,
+          "optimality_gap_bound": 0.0
+        },
+        {
+          "message": 1,
+          "probability": 0.6800000000000002,
+          "posterior": [
+            0.32941176470588235,
+            0.02058823529411764,
+            0.6117647058823529,
+            0.03823529411764704
+          ],
+          "shortfall_probability": 0.35,
+          "contraction_probability": 0.05882352941176468,
+          "weights_producers_airlines_cash": [
+            0.5134825649751947,
+            0.4865174350248059,
+            -6.661338147750939e-16
+          ],
+          "expected_log_growth": 0.048747280282418724,
+          "optimality_gap_bound": 1.715101833582918e-12
+        }
+      ]
+    },
+    "supply_and_demand_80": {
+      "fee": 13000,
+      "capital": 1000000.0,
+      "kernel": [
+        [
+          0.15999999999999998,
+          0.6400000000000001,
+          0.03999999999999998,
+          0.15999999999999998
+        ],
+        [
+          0.6400000000000001,
+          0.15999999999999998,
+          0.15999999999999998,
+          0.03999999999999998
+        ],
+        [
+          0.03999999999999998,
+          0.15999999999999998,
+          0.15999999999999998,
+          0.6400000000000001
+        ],
+        [
+          0.15999999999999998,
+          0.03999999999999998,
+          0.6400000000000001,
+          0.15999999999999998
+        ]
+      ],
+      "gross_expected_log_growth": 0.051745891041359654,
+      "gross_wealth_ce": 1053108.104306451,
+      "net_wealth_ce": 1039417.698950467,
+      "reservation_price_vs_no_report": 38269.35745690808,
+      "outcomes": [
+        {
+          "message": 0,
+          "probability": 0.13119999999999998,
+          "posterior": [
+            0.34146341463414637,
+            0.3414634146341465,
+            0.1585365853658536,
+            0.15853658536585366
+          ],
+          "shortfall_probability": 0.6829268292682928,
+          "contraction_probability": 0.5000000000000001,
+          "weights_producers_airlines_cash": [
+            0.5999999999999999,
+            0.0,
+            0.40000000000000013
+          ],
+          "expected_log_growth": 0.009412139100516775,
+          "optimality_gap_bound": 8.218321178212614e-19
+        },
+        {
+          "message": 1,
+          "probability": 0.27880000000000005,
+          "posterior": [
+            0.6427546628407461,
+            0.04017216642754662,
+            0.29842180774748917,
+            0.018651362984218062
+          ],
+          "shortfall_probability": 0.6829268292682927,
+          "contraction_probability": 0.05882352941176468,
+          "weights_producers_airlines_cash": [
+            0.6,
+            0.0,
+            0.4
+          ],
+          "expected_log_growth": 0.07244154027772767,
+          "optimality_gap_bound": 0.0
+        },
+        {
+          "message": 2,
+          "probability": 0.18880000000000002,
+          "posterior": [
+            0.05932203389830505,
+            0.05932203389830508,
+            0.44067796610169485,
+            0.44067796610169496
+          ],
+          "shortfall_probability": 0.11864406779661013,
+          "contraction_probability": 0.5,
+          "weights_producers_airlines_cash": [
+            0.0,
+            0.6,
+            0.4
+          ],
+          "expected_log_growth": 0.008481761887495415,
+          "optimality_gap_bound": 0.0
+        },
+        {
+          "message": 3,
+          "probability": 0.4012000000000001,
+          "posterior": [
+            0.11166500498504484,
+            0.006979062811565299,
+            0.8295114656031904,
+            0.05184446660019938
+          ],
+          "shortfall_probability": 0.11864406779661013,
+          "contraction_probability": 0.05882352941176468,
+          "weights_producers_airlines_cash": [
+            0.0,
+            0.6,
+            0.4
+          ],
+          "expected_log_growth": 0.07156769770085301,
+          "optimality_gap_bound": 0.0
+        }
+      ]
+    },
+    "perfect_supply": {
+      "fee": 0,
+      "capital": 1000000.0,
+      "kernel": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "gross_expected_log_growth": 0.08243410161301969,
+      "gross_wealth_ce": 1085927.1102361898,
+      "net_wealth_ce": 1085927.1102361898,
+      "reservation_price_vs_no_report": 67334.8843812414,
+      "outcomes": [
+        {
+          "message": 0,
+          "probability": 0.35000000000000003,
+          "posterior": [
+            0.8,
+            0.2,
+            0.0,
+            0.0
+          ],
+          "shortfall_probability": 1.0,
+          "contraction_probability": 0.2,
+          "weights_producers_airlines_cash": [
+            0.6,
+            0.0,
+            0.4
+          ],
+          "expected_log_growth": 0.09677426757793911,
+          "optimality_gap_bound": 0.0
+        },
+        {
+          "message": 1,
+          "probability": 0.65,
+          "posterior": [
+            0.0,
+            0.0,
+            0.8,
+            0.2
+          ],
+          "shortfall_probability": 0.0,
+          "contraction_probability": 0.2,
+          "weights_producers_airlines_cash": [
+            0.0,
+            0.6,
+            0.4
+          ],
+          "expected_log_growth": 0.07471247378575538,
+          "optimality_gap_bound": 0.0
+        }
+      ]
+    }
+  },
+  "accuracy_reservation_prices": {
+    "0.5": -0.0,
+    "0.55": 2305.0283063877196,
+    "0.6": 8298.033970398536,
+    "0.7": 23398.66424374774,
+    "0.8": 38269.357456908074,
+    "0.9": 52913.61485788646,
+    "1": 67334.8843812414
+  },
+  "minimum_symmetric_accuracy_for_fee_8000": 0.5980417065384008,
+  "best_single_purchase_or_bundle": "supply_80",
+  "optional_followup_extension": {
+    "followup_fee": 2200.0,
+    "branches": [
+      {
+        "first_message": 0,
+        "followup_maximum_fee": 2775.6979624578153,
+        "buy_followup_at_2200": true,
+        "outcomes": [
+          {
+            "message": 0,
+            "probability": 0.6097560975609756,
+            "posterior": [
+              0.7168000000000001,
+              0.17920000000000003,
+              0.08319999999999997,
+              0.020799999999999992
+            ],
+            "shortfall_probability": 0.8960000000000001,
+            "contraction_probability": 0.2,
+            "weights_producers_airlines_cash": [
+              0.6,
+              0.0,
+              0.4
+            ],
+            "expected_log_growth": 0.08217756707590972,
+            "optimality_gap_bound": 0.0
+          },
+          {
+            "message": 1,
+            "probability": 0.3902439024390243,
+            "posterior": [
+              0.28,
+              0.07,
+              0.52,
+              0.13
+            ],
+            "shortfall_probability": 0.35000000000000003,
+            "contraction_probability": 0.2,
+            "weights_producers_airlines_cash": [
+              0.5161494503296822,
+              0.483850549670318,
+              -2.220446049250313e-16
+            ],
+            "expected_log_growth": 0.012725026161897305,
+            "optimality_gap_bound": 8.319449049743088e-12
+          }
+        ]
+      },
+      {
+        "first_message": 1,
+        "followup_maximum_fee": 1839.1129105153632,
+        "buy_followup_at_2200": false,
+        "outcomes": [
+          {
+            "message": 0,
+            "probability": 0.2711864406779661,
+            "posterior": [
+              0.27999999999999997,
+              0.06999999999999999,
+              0.52,
+              0.13
+            ],
+            "shortfall_probability": 0.35,
+            "contraction_probability": 0.2,
+            "weights_producers_airlines_cash": [
+              0.5161494501194709,
+              0.4838505498805293,
+              -2.220446049250313e-16
+            ],
+            "expected_log_growth": 0.012725026161897308,
+            "optimality_gap_bound": 9.597638373614295e-12
+          },
+          {
+            "message": 1,
+            "probability": 0.728813559322034,
+            "posterior": [
+              0.026046511627906964,
+              0.006511627906976741,
+              0.7739534883720931,
+              0.19348837209302328
+            ],
+            "shortfall_probability": 0.03255813953488371,
+            "contraction_probability": 0.2,
+            "weights_producers_airlines_cash": [
+              9.71445146547012e-17,
+              0.6,
+              0.3999999999999999
+            ],
+            "expected_log_growth": 0.06830966328731151,
+            "optimality_gap_bound": 5.835366343494222e-18
+          }
+        ]
+      }
+    ],
+    "net_wealth_ce": 1044932.4657637785
+  },
+  "v2_extensions": {
+    "oracle_bounds": {
+      "perfect_supply": 67334.8843812414,
+      "perfect_contraction": 37556.9108599384,
+      "perfect_full_state": 72553.78379943267,
+      "perfect_contraction_after_perfect_supply_fee_free": 5595.684164437612,
+      "full_state_weights": [
+        [
+          0.6,
+          0.0,
+          0.4
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.6,
+          0.4
+        ],
+        [
+          0.0,
+          7.632783294297951e-17,
+          0.9999999999999999
+        ]
+      ]
+    },
+    "overall_accuracy_80_error_split": {
+      "sensitivity=1.00, specificity=0.6923": 45006.60649489939,
+      "sensitivity=0.90, specificity=0.7462": 41643.90232019276,
+      "sensitivity=0.80, specificity=0.8000": 38269.357456908074,
+      "sensitivity=0.70, specificity=0.8538": 34882.93021184287,
+      "sensitivity=0.60, specificity=0.9077": 31484.578744985378
+    },
+    "reliability_60_or_80_single_report": 23398.66424374774,
+    "contraction_reliability_incremental_value_after_supply": {
+      "0.8": 1.3766765505351941e-11,
+      "0.82": 10.748900067023879,
+      "0.85": 1101.5868823078347,
+      "0.9": 5491.360209159233,
+      "1.0": 14421.00752173702
+    },
+    "contraction_reliability_where_incremental_value_turns_positive": 0.815378316791284,
+    "incremental_contraction_value_by_cap": {
+      "0.5": 6.8833827526759706e-12,
+      "0.6": 1.3766765505351941e-11,
+      "0.7": -0.0,
+      "0.75": 2.7533531010703882e-11,
+      "0.8": 0.09273194696615837,
+      "1.0": 170.58688494544637
+    },
+    "joint_weights_with_85pct_contraction_report": [
+      [
+        0.12119617392659539,
+        0.0,
+        0.8788038260734046
+      ],
+      [
+        0.6,
+        0.0,
+        0.4
+      ],
+      [
+        3.1305322545057826e-17,
+        0.054220905613488836,
+        0.9457790943865111
+      ],
+      [
+        0.20012362723265334,
+        0.6,
+        0.1998763727673467
+      ]
+    ],
+    "joint_weights_without_concentration_limit": [
+      [
+        0.8567830732501848,
+        0.0,
+        0.14321692674981523
+      ],
+      [
+        1.0,
+        5.551115123125783e-17,
+        0.0
+      ],
+      [
+        3.1512409570043946e-18,
+        0.7944158736058987,
+        0.20558412639410129
+      ],
+      [
+        3.95516952522712e-16,
+        1.0,
+        -4.440892098500626e-16
+      ]
+    ],
+    "joint_branch_partial_derivatives_at_optimum": [
+      [
+        0.007402405639161877,
+        -0.15594972999042322
+      ],
+      [
+        0.11231717437226932,
+        -0.041901040125204486
+      ],
+      [
+        -0.11409871921390187,
+        0.005895542849371528
+      ],
+      [
+        -0.002317777306638274,
+        0.11102935250824661
+      ]
+    ],
+    "supply_90_break_even_fee_vs_supply_80_at_8000": 23105.168431939208,
+    "menu_without_concentration_limit": {
+      "supply_80": {
+        "net_wealth_ce": 1075439.73791128,
+        "maximum_fee": 65773.8897553279
+      },
+      "supply_90": {
+        "net_wealth_ce": 1079033.3292587784,
+        "maximum_fee": 89534.94098075978
+      },
+      "demand_80": {
+        "net_wealth_ce": 1028535.1533501117,
+        "maximum_fee": 20215.98496610966
+      },
+      "supply_and_demand_80": {
+        "net_wealth_ce": 1070203.20962724,
+        "maximum_fee": 65934.54169280909
+      },
+      "no_report": {
+        "net_wealth_ce": 1012806.3338219804
+      }
+    },
+    "best_without_concentration_limit": "supply_90",
+    "preemption_by_public_news": {
+      "phi=0.5, rho=0.25": {
+        "maximum_fee": 28841.556742079472,
+        "net_wealth_ce_at_8000": 1043383.6886473353,
+        "wealth_ce_invest_now": 1012806.3338219804,
+        "wealth_ce_wait_without_report": 1021462.5794228356
+      },
+      "phi=0.5, rho=0.5": {
+        "maximum_fee": 19321.335735761037,
+        "net_wealth_ce_at_8000": 1042085.7544202025,
+        "wealth_ce_invest_now": 1012806.3338219804,
+        "wealth_ce_wait_without_report": 1030192.8081588667
+      },
+      "phi=1.0, rho=0.25": {
+        "maximum_fee": 28841.556742079465,
+        "net_wealth_ce_at_8000": 1034636.0478306278,
+        "wealth_ce_invest_now": 1012806.3338219804,
+        "wealth_ce_wait_without_report": 1012898.723336411
+      },
+      "phi=1.0, rho=0.5": {
+        "maximum_fee": 19321.335735761037,
+        "net_wealth_ce_at_8000": 1024685.4845796278,
+        "wealth_ce_invest_now": 1012806.3338219804,
+        "wealth_ce_wait_without_report": 1012991.1212787337
+      }
+    },
+    "followup_dependence": {
+      "repeat_probability=0.0": {
+        "ceiling_after_warning": 2775.6979624578153,
+        "ceiling_after_all_clear": 1839.1129105153632,
+        "net_wealth_ce_of_policy": 1044932.4657637785
+      },
+      "repeat_probability=0.2": {
+        "ceiling_after_warning": 2221.180397031036,
+        "ceiling_after_all_clear": 1471.5632999545285,
+        "net_wealth_ce_of_policy": 1044692.4050885205
+      },
+      "repeat_probability=0.3": {
+        "ceiling_after_warning": 1943.8050604905009,
+        "ceiling_after_all_clear": 1287.7373346701893,
+        "net_wealth_ce_of_policy": 1044683.2394719973
+      },
+      "reliability_60_or_100": {
+        "ceiling_after_warning": 2082.502443847768,
+        "ceiling_after_all_clear": 1379.6545813053199,
+        "net_wealth_ce_of_policy": 1044683.2394719973
+      }
+    },
+    "complementary_records": {
+      "record_x_alone": -0.0,
+      "record_y_alone": -0.0,
+      "both_records": 38269.357456908074
+    },
+    "return_perturbations_contraction_increment": {
+      "plus_minus_0.01": {
+        "draws": 200,
+        "share_with_increment_below_1_euro": 0.605,
+        "largest_increment": 669.0437875762474,
+        "share_where_supply_80_remains_best": 1.0
+      },
+      "plus_minus_0.03": {
+        "draws": 200,
+        "share_with_increment_below_1_euro": 0.35,
+        "largest_increment": 3976.1803682452983,
+        "share_where_supply_80_remains_best": 1.0
+      }
+    }
+  },
+  "v3_extensions": {
+    "supply_80_ceiling_by_alternative": {
+      "invest_without_report": 38269.35745690798,
+      "contraction_80_at_5000": 23333.74024552037,
+      "supply_90_at_30000": 15001.442421941785
+    },
+    "supply_80_ceiling_against_best_alternative": 15001.442421941785,
+    "binding_alternative": "supply_90_at_30000",
+    "symmetric_accuracy_needed_at_8000": {
+      "invest_without_report": 0.5980417065385046,
+      "contraction_80_at_5000": 0.6984749499211281,
+      "supply_90_at_30000": 0.7538394036688859
+    },
+    "package_with_followup_ceiling_by_alternative": {
+      "invest_without_report": 38470.97069898938,
+      "contraction_80_at_5000": 23552.51132337059,
+      "supply_90_at_30000": 15229.78540832772
+    },
+    "contraction_90_after_supply": {
+      "incremental_ceiling_after_supply_at_8000": 5491.360209159233,
+      "pair_net_ce_at_13000": 1045203.5752849333,
+      "supply_80_alone_net_ce_at_8000": 1044683.2394719991,
+      "gain_from_adding_it": 520.3358129342087
+    },
+    "bound_ranking_counterexample": {
+      "supply_60_net_ce_at_8000": 1013110.7102407571,
+      "contraction_80_net_ce_at_5000": 1028535.1533501117
+    },
+    "return_perturbations_exact_counts": {
+      "plus_minus_0.01": {
+        "draws": 200,
+        "increment_at_least_1_euro": 79,
+        "increment_above_0_0001_euro": 86,
+        "largest_increment": 669.0437875762474,
+        "increment_99th_percentile": 499.1900594602677,
+        "increment_below_5000_in_every_draw": true,
+        "best_initial_offer": {
+          "supply_80": 200
+        }
+      },
+      "plus_minus_0.03": {
+        "draws": 200,
+        "increment_at_least_1_euro": 130,
+        "increment_above_0_0001_euro": 133,
+        "largest_increment": 3976.1803682452983,
+        "increment_99th_percentile": 3230.580549434742,
+        "increment_below_5000_in_every_draw": true,
+        "best_initial_offer": {
+          "supply_80": 200
+        }
+      }
+    },
+    "joint_branch_strict_margins": [
+      {
+        "weights": [
+          0.5999999999999999,
+          0.0
+        ],
+        "signed_margins": [
+          0.007402405639161877,
+          0.15594972999042322
+        ]
+      },
+      {
+        "weights": [
+          0.6,
+          0.0
+        ],
+        "signed_margins": [
+          0.11231717437226932,
+          0.041901040125204486
+        ]
+      },
+      {
+        "weights": [
+          0.0,
+          0.6
+        ],
+        "signed_margins": [
+          0.11409871921390187,
+          0.005895542849371528
+        ]
+      },
+      {
+        "weights": [
+          0.0,
+          0.6
+        ],
+        "signed_margins": [
+          0.002317777306638274,
+          0.11102935250824661
+        ]
+      }
+    ],
+    "smallest_strict_margin": 0.002317777306638274,
+    "public_news_value_of_waiting_without_report": {
+      "phi=0.5, rho=0.25": 8656.24560085521,
+      "phi=0.5, rho=0.5": 17386.474336886313,
+      "phi=1.0, rho=0.25": 92.38951443065889,
+      "phi=1.0, rho=0.5": 184.78745675331447
+    },
+    "false_alarms_concentrated_in_contraction": {
+      "false_alarm_row3=0.200, row4=0.2": {
+        "maximum_fee_vs_no_report": 38269.357456908074,
+        "net_wealth_ce_at_8000": 1044683.2394719991
+      },
+      "false_alarm_row3=0.100, row4=0.6": {
+        "maximum_fee_vs_no_report": 37353.256917644365,
+        "net_wealth_ce_at_8000": 1043689.0690913093
+      },
+      "false_alarm_row3=0.000, row4=1.0": {
+        "maximum_fee_vs_no_report": 37613.96846092806,
+        "net_wealth_ce_at_8000": 1043971.8057260837
+      }
+    }
+  },
+  "v4_extensions": {
+    "bond_fund": {
+      "contraction": 0.15,
+      "otherwise": -0.06,
+      "prior_expected_return": -0.018000000000000002
+    },
+    "menu": {
+      "no_report": {
+        "fee": 0,
+        "net_wealth_ce_with_bond_fund": 1012806.3338219802,
+        "net_wealth_ce_without_bond_fund": 1012806.3338219802,
+        "branches": [
+          {
+            "probability": 1.0,
+            "weights": [
+              0.5161495424147077,
+              0.4838504575852923,
+              1.734723475976807e-18
+            ],
+            "cash": 0.0
+          }
+        ]
+      },
+      "supply_80": {
+        "fee": 8000,
+        "net_wealth_ce_with_bond_fund": 1044683.2394719991,
+        "net_wealth_ce_without_bond_fund": 1044683.2394719991,
+        "branches": [
+          {
+            "probability": 0.41000000000000003,
+            "weights": [
+              0.6,
+              0.0,
+              0.0
+            ],
+            "cash": 0.4
+          },
+          {
+            "probability": 0.59,
+            "weights": [
+              0.0,
+              0.6,
+              0.0
+            ],
+            "cash": 0.4
+          }
+        ]
+      },
+      "supply_90": {
+        "fee": 30000,
+        "net_wealth_ce_with_bond_fund": 1037309.9637156173,
+        "net_wealth_ce_without_bond_fund": 1037309.9637156173,
+        "branches": [
+          {
+            "probability": 0.38000000000000006,
+            "weights": [
+              0.6,
+              0.0,
+              0.0
+            ],
+            "cash": 0.4
+          },
+          {
+            "probability": 0.6200000000000001,
+            "weights": [
+              0.0,
+              0.6,
+              0.0
+            ],
+            "cash": 0.4
+          }
+        ]
+      },
+      "demand_80": {
+        "fee": 5000,
+        "net_wealth_ce_with_bond_fund": 1036715.7696960927,
+        "net_wealth_ce_without_bond_fund": 1028535.1533501117,
+        "branches": [
+          {
+            "probability": 0.32,
+            "weights": [
+              0.0,
+              0.0,
+              0.6
+            ],
+            "cash": 0.4
+          },
+          {
+            "probability": 0.6800000000000002,
+            "weights": [
+              0.5134825647541732,
+              0.4865174352458268,
+              0.0
+            ],
+            "cash": 0.0
+          }
+        ]
+      },
+      "supply_and_demand_80": {
+        "fee": 13000,
+        "net_wealth_ce_with_bond_fund": 1047974.6168613556,
+        "net_wealth_ce_without_bond_fund": 1039417.698950467,
+        "branches": [
+          {
+            "probability": 0.13119999999999998,
+            "weights": [
+              0.4,
+              0.0,
+              0.6
+            ],
+            "cash": 0.0
+          },
+          {
+            "probability": 0.27880000000000005,
+            "weights": [
+              0.6,
+              0.0,
+              0.0
+            ],
+            "cash": 0.4
+          },
+          {
+            "probability": 0.18880000000000002,
+            "weights": [
+              0.0,
+              0.4,
+              0.6
+            ],
+            "cash": 0.0
+          },
+          {
+            "probability": 0.4012000000000001,
+            "weights": [
+              0.0,
+              0.6,
+              0.0
+            ],
+            "cash": 0.4
+          }
+        ]
+      },
+      "supply_90_and_demand_80": {
+        "fee": 35000,
+        "net_wealth_ce_with_bond_fund": 1038709.7566309668,
+        "net_wealth_ce_without_bond_fund": 1031963.0051397636,
+        "branches": [
+          {
+            "probability": 0.12159999999999999,
+            "weights": [
+              0.6,
+              0.0,
+              0.4
+            ],
+            "cash": 0.0
+          },
+          {
+            "probability": 0.2584,
+            "weights": [
+              0.6,
+              0.0,
+              0.0
+            ],
+            "cash": 0.4
+          },
+          {
+            "probability": 0.1984,
+            "weights": [
+              0.0,
+              0.4,
+              0.6
+            ],
+            "cash": 0.0
+          },
+          {
+            "probability": 0.42160000000000003,
+            "weights": [
+              0.0,
+              0.6,
+              0.0
+            ],
+            "cash": 0.4
+          }
+        ]
+      }
+    },
+    "best_offer_with_bond_fund": "supply_and_demand_80",
+    "gain_over_supply_80_alone": 3291.377389356494,
+    "contraction_report_value_after_supply": {
+      "0.50": {
+        "without_bond_fund": 6.8833827526759706e-12,
+        "with_bond_fund": 6.8833827526759706e-12
+      },
+      "0.52": {
+        "without_bond_fund": 6.8833827526759706e-12,
+        "with_bond_fund": 6.8833827526759706e-12
+      },
+      "0.54": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 0.0
+      },
+      "0.56": {
+        "without_bond_fund": 6.8833827526759706e-12,
+        "with_bond_fund": 6.8833827526759706e-12
+      },
+      "0.58": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 0.0
+      },
+      "0.60": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 266.3036240482526
+      },
+      "0.62": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 867.0148530690101
+      },
+      "0.64": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 1468.8252973267968
+      },
+      "0.66": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 2070.2703256250174
+      },
+      "0.68": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 2671.350159842228
+      },
+      "0.70": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 3272.0650217222314
+      },
+      "0.72": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 3872.4151328742187
+      },
+      "0.74": {
+        "without_bond_fund": 6.8833827526759706e-12,
+        "with_bond_fund": 4472.400714772806
+      },
+      "0.76": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 5334.655888540737
+      },
+      "0.78": {
+        "without_bond_fund": 6.8833827526759706e-12,
+        "with_bond_fund": 6709.563546569718
+      },
+      "0.80": {
+        "without_bond_fund": 1.3766765505351941e-11,
+        "with_bond_fund": 8099.874205946139
+      },
+      "0.82": {
+        "without_bond_fund": 10.748900067016995,
+        "with_bond_fund": 9488.223044058408
+      },
+      "0.84": {
+        "without_bond_fund": 507.0670004796796,
+        "with_bond_fund": 10898.713508947912
+      },
+      "0.86": {
+        "without_bond_fund": 1918.2243935801905,
+        "with_bond_fund": 12586.553492132214
+      },
+      "0.88": {
+        "without_bond_fund": 3695.6664004973677,
+        "with_bond_fund": 15140.193159236575
+      },
+      "0.90": {
+        "without_bond_fund": 5491.360209159233,
+        "with_bond_fund": 17822.8003947631
+      },
+      "0.92": {
+        "without_bond_fund": 7283.791342403358,
+        "with_bond_fund": 20498.040778332255
+      },
+      "0.94": {
+        "without_bond_fund": 9072.96572832888,
+        "with_bond_fund": 23165.934540452276
+      },
+      "0.96": {
+        "without_bond_fund": 10858.889284263914,
+        "with_bond_fund": 25826.501856075334
+      },
+      "0.98": {
+        "without_bond_fund": 12641.56791678505,
+        "with_bond_fund": 28479.76284475001
+      },
+      "1.00": {
+        "without_bond_fund": 14421.00752173702,
+        "with_bond_fund": 31125.737570773574
+      },
+      "0.85": {
+        "without_bond_fund": 1101.5868823078072,
+        "with_bond_fund": 11651.122973319852
+      },
+      "0.95": {
+        "without_bond_fund": 9966.33349063241,
+        "with_bond_fund": 24497.13274530741
+      }
+    },
+    "reliability_at_which_value_reaches_5000": {
+      "without_bond_fund": 0.89452356665493,
+      "with_bond_fund": 0.75400184979419
+    },
+    "contraction_report_value_by_supply_accuracy": {
+      "0.5000": {
+        "without_bond_fund": 20054.25708638108,
+        "with_bond_fund": 27723.77988549556
+      },
+      "0.5125": {
+        "without_bond_fund": 19968.257400597435,
+        "with_bond_fund": 27638.458814290614
+      },
+      "0.5250": {
+        "without_bond_fund": 19762.456280623162,
+        "with_bond_fund": 27434.28164955585
+      },
+      "0.5375": {
+        "without_bond_fund": 19545.344035115642,
+        "with_bond_fund": 27218.882614203354
+      },
+      "0.5500": {
+        "without_bond_fund": 19210.360597920528,
+        "with_bond_fund": 26886.542496481186
+      },
+      "0.5625": {
+        "without_bond_fund": 18609.01418531942,
+        "with_bond_fund": 26289.94124589683
+      },
+      "0.5750": {
+        "without_bond_fund": 17666.898102923966,
+        "with_bond_fund": 25355.259303550883
+      },
+      "0.5875": {
+        "without_bond_fund": 16399.897173327685,
+        "with_bond_fund": 24098.256146553416
+      },
+      "0.6000": {
+        "without_bond_fund": 14965.743692247608,
+        "with_bond_fund": 22675.4194214762
+      },
+      "0.6125": {
+        "without_bond_fund": 13498.862495474872,
+        "with_bond_fund": 21220.113231707994
+      },
+      "0.6250": {
+        "without_bond_fund": 12029.778980378547,
+        "with_bond_fund": 19762.622101881097
+      },
+      "0.6375": {
+        "without_bond_fund": 10558.489840483679,
+        "with_bond_fund": 18302.94275161161
+      },
+      "0.6500": {
+        "without_bond_fund": 9084.991764350949,
+        "with_bond_fund": 16841.071895590434
+      },
+      "0.6625": {
+        "without_bond_fund": 7615.390311308657,
+        "with_bond_fund": 15383.066914812041
+      },
+      "0.6750": {
+        "without_bond_fund": 6287.021235550565,
+        "with_bond_fund": 14071.240713163113
+      },
+      "0.6875": {
+        "without_bond_fund": 5163.581686070957,
+        "with_bond_fund": 13006.312002082881
+      },
+      "0.7000": {
+        "without_bond_fund": 4195.564453302678,
+        "with_bond_fund": 12148.797074334032
+      },
+      "0.7125": {
+        "without_bond_fund": 3259.4355079483357,
+        "with_bond_fund": 11394.930770877565
+      },
+      "0.7250": {
+        "without_bond_fund": 2374.7373776602285,
+        "with_bond_fund": 10750.109635092665
+      },
+      "0.7375": {
+        "without_bond_fund": 1586.3939882653283,
+        "with_bond_fund": 10176.124142662
+      },
+      "0.7500": {
+        "without_bond_fund": 917.5345155993828,
+        "with_bond_fund": 9622.575903767847
+      },
+      "0.7625": {
+        "without_bond_fund": 376.6205513375322,
+        "with_bond_fund": 9072.703972825528
+      },
+      "0.7750": {
+        "without_bond_fund": 68.1805427520249,
+        "with_bond_fund": 8625.256410794354
+      },
+      "0.7875": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 8329.913005194214
+      },
+      "0.8000": {
+        "without_bond_fund": 1.3766765505351941e-11,
+        "with_bond_fund": 8099.874205946139
+      },
+      "0.8125": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 7869.781610359362
+      },
+      "0.8250": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 7639.635205853207
+      },
+      "0.8375": {
+        "without_bond_fund": 1.3766765505351941e-11,
+        "with_bond_fund": 7409.434979844065
+      },
+      "0.8500": {
+        "without_bond_fund": 1.3766765505351941e-11,
+        "with_bond_fund": 7179.180919745347
+      },
+      "0.8625": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6948.873012967502
+      },
+      "0.8750": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6734.9075080356015
+      },
+      "0.8875": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6566.956595783897
+      },
+      "0.9000": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6443.356709174847
+      },
+      "0.9125": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6327.594813361411
+      },
+      "0.9250": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6227.826809120681
+      },
+      "0.9375": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6152.823127684181
+      },
+      "0.9500": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6103.455684598931
+      },
+      "0.9625": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6080.187788925814
+      },
+      "0.9750": {
+        "without_bond_fund": 1.3766765505351941e-11,
+        "with_bond_fund": 6065.572063981504
+      },
+      "0.9875": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6050.956122367006
+      },
+      "1.0000": {
+        "without_bond_fund": 0.0,
+        "with_bond_fund": 6036.339964079139
+      }
+    },
+    "supply_accuracy_above_which_value_is_below_5000_without_bond_fund": 0.6895445191162001,
+    "value_by_bond_returns": {
+      "gain=0.08, loss=-0.04": 3500.534186619439,
+      "gain=0.08, loss=-0.05": 2584.755159840989,
+      "gain=0.08, loss=-0.06": 1798.0544819408697,
+      "gain=0.08, loss=-0.07": 1166.5144908756185,
+      "gain=0.10, loss=-0.04": 5372.006076668504,
+      "gain=0.10, loss=-0.05": 4450.400044984508,
+      "gain=0.10, loss=-0.06": 3522.505138207339,
+      "gain=0.10, loss=-0.07": 2626.305003710555,
+      "gain=0.12, loss=-0.04": 7218.046487460443,
+      "gain=0.12, loss=-0.05": 6298.164836178988,
+      "gain=0.12, loss=-0.06": 5372.006076668504,
+      "gain=0.12, loss=-0.07": 4439.489826825413,
+      "gain=0.15, loss=-0.04": 9459.386239020076,
+      "gain=0.15, loss=-0.05": 9023.472285060081,
+      "gain=0.15, loss=-0.06": 8099.874205946139,
+      "gain=0.15, loss=-0.07": 7169.936213940498
+    },
+    "bond_gain_at_which_value_reaches_5000": 0.11595533965390961,
+    "bounds_with_bond_fund": {
+      "perfect_supply": 67334.88438124166,
+      "perfect_contraction": 54003.00075686633,
+      "perfect_full_state": 88401.85213543018
+    },
+    "return_perturbations": {
+      "plus_minus_0.01": {
+        "draws": 200,
+        "above_5000_with_bond_fund": 200,
+        "above_5000_without_bond_fund": 0,
+        "fund_not_held_before_a_contraction_warning": 200,
+        "both_conditions": 200,
+        "larger_with_bond_fund": 200,
+        "range_with_bond_fund": [
+          6929.313902897514,
+          9757.281839038007
+        ],
+        "largest_without_bond_fund": 534.84198349294
+      },
+      "plus_minus_0.02": {
+        "draws": 200,
+        "above_5000_with_bond_fund": 200,
+        "above_5000_without_bond_fund": 0,
+        "fund_not_held_before_a_contraction_warning": 186,
+        "both_conditions": 186,
+        "larger_with_bond_fund": 200,
+        "range_with_bond_fund": [
+          5811.508294550371,
+          11706.497878153074
+        ],
+        "largest_without_bond_fund": 2015.3399351824862
+      }
+    },
+    "by_contraction_probability": {
+      "0.10": {
+        "value": 1620.0527517374348,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.11": {
+        "value": 2016.1864106852772,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.12": {
+        "value": 2412.1616234971966,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.13": {
+        "value": 2808.1898679049395,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.14": {
+        "value": 3225.128973366065,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.15": {
+        "value": 3675.382995584594,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.16": {
+        "value": 4231.693578925782,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.17": {
+        "value": 5105.050018478726,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.18": {
+        "value": 6103.518681413851,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.19": {
+        "value": 7102.202261944329,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.20": {
+        "value": 8099.874205946139,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.21": {
+        "value": 9096.535538176697,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.22": {
+        "value": 10092.187282355459,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.23": {
+        "value": 11086.83046116486,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.24": {
+        "value": 12080.466096251364,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.25": {
+        "value": 13073.095208226589,
+        "fund_not_held_before_a_contraction_warning": true
+      },
+      "0.26": {
+        "value": 14050.616300447824,
+        "fund_not_held_before_a_contraction_warning": false
+      },
+      "0.27": {
+        "value": 14732.193730924748,
+        "fund_not_held_before_a_contraction_warning": false
+      },
+      "0.28": {
+        "value": 15127.246308474907,
+        "fund_not_held_before_a_contraction_warning": false
+      },
+      "0.29": {
+        "value": 15599.431216509678,
+        "fund_not_held_before_a_contraction_warning": false
+      },
+      "0.30": {
+        "value": 16152.672084848453,
+        "fund_not_held_before_a_contraction_warning": false
+      }
+    },
+    "supply_80_ceiling_with_bond_fund_against_best_alternative": 16725.800129378098,
+    "ceiling_by_share_of_false_alarms_in_contractions": {
+      "0.20": 38269.357456908074,
+      "0.25": 38154.89258335637,
+      "0.30": 38040.414086232035,
+      "0.35": 37925.92196391358,
+      "0.40": 37811.41621477932,
+      "0.45": 37696.896837207445,
+      "0.50": 37582.363829575836,
+      "0.55": 37467.81719026228,
+      "0.60": 37353.25691764435,
+      "0.65": 37238.68301009942,
+      "0.70": 37124.09546600463,
+      "0.75": 37009.49428373701,
+      "0.80": 36894.87946167329,
+      "0.85": 36780.25099819012,
+      "0.90": 36686.16374475413,
+      "0.95": 37059.552780818725,
+      "1.00": 37613.968460928045
+    },
+    "report_message_reaches_market": {
+      "phi=0.5, rho=0.25": {
+        "maximum_fee": 28841.556742079465,
+        "expected_price_change": [
+          -0.0010628863598874522,
+          -0.0019296630703650834
+        ],
+        "gain_from_waiting_without_report": 4360.42906623646
+      },
+      "phi=0.5, rho=0.5": {
+        "maximum_fee": 19321.335735761037,
+        "expected_price_change": [
+          -0.0010628863598874522,
+          -0.0019296630703650834
+        ],
+        "gain_from_waiting_without_report": 8739.631061715825
+      },
+      "phi=0.5, rho=1.0": {
+        "maximum_fee": -0.0,
+        "expected_price_change": [
+          -0.0010628863598874522,
+          -0.0019296630703650834
+        ],
+        "gain_from_waiting_without_report": 17554.67748029149
+      },
+      "phi=1.0, rho=0.25": {
+        "maximum_fee": 28841.556742079472,
+        "expected_price_change": [
+          -7.632783294297951e-17,
+          0.0
+        ],
+        "gain_from_waiting_without_report": 36.73505111145836
+      },
+      "phi=1.0, rho=0.5": {
+        "maximum_fee": 19321.335735761033,
+        "expected_price_change": [
+          -7.632783294297951e-17,
+          0.0
+        ],
+        "gain_from_waiting_without_report": 73.47143462377304
+      },
+      "phi=1.0, rho=1.0": {
+        "maximum_fee": -0.0,
+        "expected_price_change": [
+          -7.632783294297951e-17,
+          0.0
+        ],
+        "gain_from_waiting_without_report": 146.94819904392807
+      }
+    },
+    "even_chance_of_news": {
+      "phi=0.5": {
+        "expected_price_change": [
+          -0.003074451272387417,
+          -0.005908994983847719
+        ],
+        "supply_80_net_wealth_ce": 1042085.7544202025,
+        "supply_80_maximum_fee": 19321.335735761037,
+        "demand_80_net_wealth_ce": 1028535.1533501117
+      },
+      "phi=1.0": {
+        "expected_price_change": [
+          -6.245004513516506e-17,
+          -1.249000902703301e-16
+        ],
+        "supply_80_net_wealth_ce": 1024685.4845796278,
+        "supply_80_maximum_fee": 19321.335735761037,
+        "demand_80_net_wealth_ce": 1028535.1533501117
+      }
+    }
+  },
+  "max_first_order_gap": 8.319449049743088e-12,
+  "checks_passed": true
+}

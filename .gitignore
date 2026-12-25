@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+general_argument/figures/
+oil_report/figure.html
